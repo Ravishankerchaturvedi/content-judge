@@ -1,0 +1,10 @@
+{
+  "threshold": 18,
+  "dimensions": {
+    "clarity": "The point is understandable without extra context.",
+    "audience_fit": "The draft serves one audience problem.",
+    "evidence": "Claims are supported, qualified, or framed as opinion.",
+    "actionability": "The reader has a practical next step.",
+    "specificity": "The draft avoids generic advice and empty superlatives."
+  }
+}
