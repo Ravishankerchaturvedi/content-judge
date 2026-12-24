@@ -7,8 +7,6 @@
 
 **Make content review checkable: score a draft against five plain-language dimensions, then block unsupported claims before a human approves it.**
 
-Part #10 of the Influence Engine parts series (Make step).
-
 ## Problem
 
 Editorial review often mixes taste, evidence, and approval into one vague conversation. `content-judge` gives an agent a repeatable baseline: a transparent score, an explainable claim gate, and a stable exit code. It does not publish, send, or call a model.
