@@ -1,7 +1,7 @@
 ---
 name: content-judge
 description: Score a content draft against a transparent rubric and run a deterministic claim gate before human approval.
-version: 0.1.0
+version: 0.1.1
 author: Ravi Shanker Chaturvedi
 license: MIT
 platforms: [linux, macos, windows]

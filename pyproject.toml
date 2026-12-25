@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "content-judge"
-version = "0.1.0"
+version = "0.1.1"
 description = "Score content drafts against a transparent rubric and block unsupported claims before publication."
 readme = "README.md"
 license = { text = "MIT" }

@@ -48,7 +48,7 @@ def claim_gate(text: str, allowed_numbers: set[str] | None = None) -> dict[str, 
     violations: list[dict[str, str]] = []
     lower = text.lower()
     for phrase in _BANNED:
-        if phrase in lower:
+        if re.search(rf"\b{re.escape(phrase)}\b", lower):
             violations.append({"rule": "banned_claim", "match": phrase, "why": "Absolute or inflated language needs human proof."})
     for match in _NUMBER.finditer(text):
         raw = match.group(0).strip().lower().replace(" ", "")

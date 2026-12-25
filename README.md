@@ -23,7 +23,7 @@ pip install -e .[test]
 content-judge examples/research-summary.md --rubric rubric.json
 ```
 
-Real output (run on 2026-12-22):
+Real output (run on 2026-12-25):
 
 ```json
 {
@@ -39,7 +39,27 @@ Real output (run on 2026-12-22):
 Try a blocked claim:
 
 ```bash
-content-judge --claim-gate examples/editorial-calendar.md
+content-judge --claim-gate examples/unsupported-claim.md
+```
+
+Output (run on 2026-12-25, exit code `1`):
+
+```json
+{
+  "status": "blocked",
+  "violations": [
+    {
+      "match": "guaranteed",
+      "rule": "banned_claim",
+      "why": "Absolute or inflated language needs human proof."
+    },
+    {
+      "match": "14 days",
+      "rule": "untraceable_number",
+      "why": "Numbers must be supplied in the allowed evidence set."
+    }
+  ]
+}
 ```
 
 ## How it works
